@@ -53,7 +53,8 @@ We provided our raw data used in our experiment in the follow links:
 ### Our Processed Data
 We provided our processed data for chromosomes 19 from Mouse Embryogenesis (Dataset 1) in the follow links:
 [https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1](https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1)
-# Step 2: Train
+
+# Step 2: Training
 1. Run `torchrun --nproc_per_node=1 --master_port=4321 train.py` (available in *scripts* directory) with the following arguments:
     * `--epoch`: The number of epochs to train the model for.
     * `--max_HiC`: The normalization constant. The data is cut off at this maximum value and divided by it to normalize into the range [0, 1]. HiCForecast default is 300.
@@ -114,7 +115,7 @@ cd scripts
    * `--gt_path`: Path to original ground truth matrix with shape (T, N, N), where T is the number of timesteps in the timeseries and N is the dimension of each NxN Hi-C matrix.
 
 ```
-python3 inference.py --max_HiC 300 --patch_size 64 --cut_off --model_path ./HiCForecast_train_<current_time*>/cache/hicforecast.pkl --data_path ./../example_data/processed/input_patches/data_chr19_64.npy --output_path ./../HiCForecast_prediction --file_index_path ./../example_data/processed/input_patches/data_index_chr19_64.npy --no_batch_max --gt_path ./../example_data/processed/data_gt_chr19_64.npy 
+python3 inference.py --max_HiC 300 --patch_size 64 --cut_off --model_path ./../trained_model/HiCForecast.pkl --data_path ./../example_data/processed/input_patches/data_chr19_64.npy --output_path ./../HiCForecast_prediction --file_index_path ./../example_data/processed/input_patches/data_index_chr19_64.npy --no_batch_max --gt_path ./../example_data/processed/data_gt_chr19_64.npy 
 ```
 ## Output
 The result will be a file called `<output_path>.npy` in the provided *--output_path* directory containing the predictions of the next three timesteps using the first two timesteps of `data_path.npy` as input. The output shape will be (3, N, N).
@@ -124,7 +125,7 @@ The result will be a file called `<output_path>.npy` in the provided *--output_p
 2. Run `inference.py` script for inference. **Provide the model path from the training step**:
    ```
    cd scripts
-   python3 inference.py --max_HiC 300 --patch_size 64 --cut_off --model_path ./HiCForecast_train_<current_time*>/cache/hicforecast.pkl --data_path ./../example_data/processed/input_patches/data_chr19_64.npy --output_path ./../HiCForecast_prediction --file_index_path ./../example_data/processed/input_patches/data_index_chr19_64.npy --no_batch_max --gt_path ./../example_data/processed/data_gt_chr19_64.npy
+   python3 inference.py --max_HiC 300 --patch_size 64 --cut_off --model_path ./../trained_model/HiCForecast.pkl --data_path ./../example_data/processed/input_patches/data_chr19_64.npy --output_path ./../HiCForecast_prediction --file_index_path ./../example_data/processed/input_patches/data_index_chr19_64.npy --no_batch_max --gt_path ./../example_data/processed/data_gt_chr19_64.npy
    ```
 3. Go to the provided output directory to see the output. In this case we passed *./../HiCForecast_prediction*, so the output will be saved in the HiCForecast root directory with name *HiCForecast_prediction.npy*
     ```

@@ -102,6 +102,10 @@ We provided a bash script **train.sh** in **scripts** directory for Training Wit
 cd scripts
 ./train.sh
 ```
+
+## Trained Model
+We provided our trained model in **trained_model** directory used during our experiment.
+
 # Step 3: Inference
 1. Run `python3 inference.py` (available in *scripts* directory) with the following arguments:
    * `--max_HiC`: The normalization value. The HiCForecast default is 300.

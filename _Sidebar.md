@@ -1,5 +1,5 @@
 # HiCForecast
-* [About](https://github.com/OluwadareLab/HiCForecast/wiki)
+* [Introduction](https://github.com/OluwadareLab/HiCForecast/wiki)
 # Installation
 * [Required Packages](https://github.com/OluwadareLab/HiCForecast/wiki/Installation)
 * [Pip](https://github.com/OluwadareLab/HiCForecast/wiki/Installation#pip)

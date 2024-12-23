@@ -1,7 +1,7 @@
 **Dynamic Network Optical Flow Estimation Algorithm for Spatiotemporal Hi-C Data Forecasting**
 
 ***
-# [OluwadareLab, University of Colorado, Colorado Springs](https://uccs-bioinformatics.com/)
+## [OluwadareLab, University of Colorado, Colorado Springs](https://uccs-bioinformatics.com/)
 ***
 
 ![hicforecast_architecture](https://github.com/OluwadareLab/HiCForecast/blob/dev/hicforecast.jpg)

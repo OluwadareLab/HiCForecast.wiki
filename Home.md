@@ -6,25 +6,12 @@
 
 ![hicforecast_architecture](https://github.com/OluwadareLab/HiCForecast/blob/dev/hicforecast.jpg)
 
-# Developers
-
-Dmitry Pinchuk <br>
-Department of Computer Science <br>
-University of Wisconsin-Madison <br>
-Email: dpinchuk@wisc.edu <br>
-<br>
-H M A Mohit Chowdhury<br>
-Department of Computer Science<br>
-University of Colorado Colorado Springs<br>
-Email: hchowdhu@uccs.edu<br>
-<br>
-Abhishek Pandeya<br>
-Department of Computer Science<br>
-University of Colorado Colorado Springs<br>
-Email: apandeya@uccs.edu<br>
-
-# Contact
-Dr. Oluwatosin Oluwadare <br>
-Department of Computer Science <br>
-University of Colorado, Colorado Springs <br>
-Email: ooluwada@uccs.edu <br>
+Follow the links below to get started with HiCForecast
+# Installation
+* [Required Packages](https://github.com/OluwadareLab/HiCForecast/wiki/Installation)
+* [Pip](https://github.com/OluwadareLab/HiCForecast/wiki/Installation#pip)
+* [Docker](https://github.com/OluwadareLab/HiCForecast/wiki/Installation#docker)
+# Running HiCForecast
+* [Step 1: Data Preprocessing](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-1-data-preprocessing)
+* [Step 2: Training](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-2-train)
+* [Step 3: Inference](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-3-inference)

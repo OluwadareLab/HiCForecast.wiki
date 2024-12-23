@@ -6,7 +6,7 @@
 
 ![hicforecast_architecture](https://github.com/OluwadareLab/HiCForecast/blob/dev/hicforecast.jpg)
 
-#### Developers:
+#### Developers
 
 Dmitry Pinchuk <br>
 Department of Computer Science <br>
@@ -23,7 +23,7 @@ Department of Computer Science<br>
 University of Colorado Colorado Springs<br>
 Email: apandeya@uccs.edu<br>
 
-#### Contact:
+#### Contact
 Dr. Oluwatosin Oluwadare <br>
 Department of Computer Science <br>
 University of Colorado, Colorado Springs <br>

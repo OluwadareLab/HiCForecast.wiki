@@ -1,5 +1,5 @@
 # HiCForecast
-* Architecture
+* [Architecture](https://github.com/OluwadareLab/HiCForecast/wiki)
 # Installation
 * Pip
 * Docker

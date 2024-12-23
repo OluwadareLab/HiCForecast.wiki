@@ -53,9 +53,6 @@ We provided our raw data used in our experiment in the follow links:
 ### Our Processed Data
 We provided our processed data for chromosomes 19 from Mouse Embryogenesis (Dataset 1) in the follow links:
 [https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1](https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1)
-
-***
-
 # Step 2: Train
 1. Run `torchrun --nproc_per_node=1 --master_port=4321 train.py` (available in *scripts* directory) with the following arguments:
     * `--epoch`: The number of epochs to train the model for.
@@ -104,8 +101,6 @@ We provided a bash script **train.sh** in **scripts** directory for Training Wit
 cd scripts
 ./train.sh
 ```
-***
-
 # Step 3: Inference
 1. Run `python3 inference.py` (available in *scripts* directory) with the following arguments:
    * `--max_HiC`: The normalization value. The HiCForecast default is 300.

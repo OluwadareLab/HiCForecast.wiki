@@ -1,9 +1,4 @@
-All the scripts are available in `scripts` directory. User should follow HiCForecast's following three steps to run with their own data:
-  1. *Data Preprocessing*
-  2. *Train*
-  3. *Inference*
-
-## Download Data
+## Step 1: Download Data
 ### Our RAW Data
 We provided our raw data used in our experiment in the follow links:
 [https://zenodo.org/records/14531696/files/hicforecast_raw.zip?download=1](https://zenodo.org/records/14531696/files/hicforecast_raw.zip?download=1)
@@ -12,13 +7,19 @@ We provided our raw data used in our experiment in the follow links:
 We provided our processed data for chromosomes 19 from Mouse Embryogenesis (Dataset 1) in the follow links:
 [https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1](https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1)
 
-# Step 0: Get HiCForecast
-Before starting, make sure you followed [Installation](https://github.com/OluwadareLab/HiCForecast/wiki/Installation) steps, downloaded [HiCForecast](https://github.com/OluwadareLab/HiCForecast) repository and all the packages are installed correctly. Our all examples are designed with the provided *example_data* in the repository. You can use your own data in [.cool](https://cooler.readthedocs.io/en/latest/schema.html) format or you can download our data from [zenodo](https://zenodo.org/records/14531696). **We recommend to follow our example in every steps to better understand the file, folder, processing and output**. To clone HiCForecast repository:
+All the scripts are available in `scripts` directory. User should follow HiCForecast's following four steps to run with their own data:
+1. *Get HiCForecast*
+2. *Data Preprocessing*
+3. *Train*
+4. *Inference*
+
+# Step 2: Get HiCForecast
+Before starting, make sure you follow [Installation](https://github.com/OluwadareLab/HiCForecast/wiki/Installation) steps, download [HiCForecast](https://github.com/OluwadareLab/HiCForecast) repository and install all the packages correctly. Our all examples are designed with the provided *example_data* in the repository. You can use your own data in [.cool](https://cooler.readthedocs.io/en/latest/schema.html) format or you can download our data from [zenodo](https://zenodo.org/records/14531696). **We recommend to follow our example in every steps to better understand the file, folder, processing and output**. To clone HiCForecast repository:
 ```
 git clone https://github.com/OluwadareLab/HiCForecast.git
 cd HiCForecast
 ```
-# Step 1: Data Preprocessing
+# Step 3: Data Preprocessing
 1.  Prepare Hi-C data in `.cool` format.
 2.  Run `python3 makedata.py` (available in *scripts* directory) with the following arguments:
     * `--ficool_dir`: The folder containing the input `.cool` files.
@@ -61,7 +62,7 @@ cd scripts
 ./makedata.sh
 ```
 
-# Step 2: Training
+# Step 4: Training
 1. Run `torchrun --nproc_per_node=1 --master_port=4321 train.py` (available in *scripts* directory) with the following arguments:
     * `--epoch`: The number of epochs to train the model for.
     * `--max_HiC`: The normalization constant. The data is cut off at this maximum value and divided by it to normalize into the range [0, 1]. HiCForecast default is 300.
@@ -113,7 +114,7 @@ cd scripts
 ## Trained Model
 We provided our trained model in **trained_model** directory used during our experiment.
 
-# Step 3: Inference
+# Step 5: Inference
 1. Run `python3 inference.py` (available in *scripts* directory) with the following arguments:
    * `--max_HiC`: The normalization value. The HiCForecast default is 300.
    * `--batch_max`: Normalization happens by dividing by the batch maximum. To turn off replace the argument with `--no_batch_max`. HiCForecast uses the `--no_batch_max` argument.

@@ -7,11 +7,6 @@ We provided our raw data used in our experiment in the follow links:
 We provided our processed data for chromosomes 19 from Mouse Embryogenesis (Dataset 1) in the follow links:
 [https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1](https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1)
 
-All the scripts are available in `scripts` directory. User should follow HiCForecast's following four steps to run with their own data:
-1. *Get HiCForecast*
-2. *Data Preprocessing*
-3. *Train*
-4. *Inference*
 
 # Step 2: Get HiCForecast
 Before starting, make sure you follow [Installation](https://github.com/OluwadareLab/HiCForecast/wiki/Installation) steps, download [HiCForecast](https://github.com/OluwadareLab/HiCForecast) repository and install all the packages correctly. Our all examples are designed with the provided *example_data* in the repository. You can use your own data in [.cool](https://cooler.readthedocs.io/en/latest/schema.html) format or you can download our data from [zenodo](https://zenodo.org/records/14531696). **We recommend to follow our example in every steps to better understand the file, folder, processing and output**. To clone HiCForecast repository:
@@ -19,6 +14,12 @@ Before starting, make sure you follow [Installation](https://github.com/Oluwadar
 git clone https://github.com/OluwadareLab/HiCForecast.git
 cd HiCForecast
 ```
+
+All the scripts are available in `scripts` directory and there is an *example_data* directory to run all the examples with our provided data. User should follow HiCForecast's following three steps to run with their own data:
+1. *Data Preprocessing*
+2. *Train*
+3. *Inference*
+
 # Step 3: Data Preprocessing
 1.  Prepare Hi-C data in `.cool` format.
 2.  Run `python3 makedata.py` (available in *scripts* directory) with the following arguments:

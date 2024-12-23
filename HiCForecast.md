@@ -1,12 +1,12 @@
 **Dynamic Network Optical Flow Estimation Algorithm for Spatiotemporal Hi-C Data Forecasting**
 
 ***
-#### [OluwadareLab, University of Colorado, Colorado Springs](https://uccs-bioinformatics.com/)
+# [OluwadareLab, University of Colorado, Colorado Springs](https://uccs-bioinformatics.com/)
 ***
 
 ![hicforecast_architecture](https://github.com/OluwadareLab/HiCForecast/blob/dev/hicforecast.jpg)
 
-#### Developers
+# Developers
 
 Dmitry Pinchuk <br>
 Department of Computer Science <br>
@@ -23,7 +23,7 @@ Department of Computer Science<br>
 University of Colorado Colorado Springs<br>
 Email: apandeya@uccs.edu<br>
 
-#### Contact
+# Contact
 Dr. Oluwatosin Oluwadare <br>
 Department of Computer Science <br>
 University of Colorado, Colorado Springs <br>

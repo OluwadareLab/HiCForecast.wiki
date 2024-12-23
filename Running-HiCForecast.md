@@ -60,7 +60,7 @@ The result will be in the provided `--output_folder` that contains the ground tr
 We provided a bash script **makedata.sh** in **scripts** directory for Data Preprocessing With example_data. Users can run this script in one line to complete this full process:
 ```
 cd scripts
-./makedata.sh
+bash makedata.sh
 ```
 
 # Step 4: Training
@@ -109,7 +109,7 @@ The result will be a folder in the same directory (*scripts* directory) called `
 We provided a bash script **train.sh** in **scripts** directory for Training With example_data. Users can run this script in one line to complete this full process:
 ```
 cd scripts
-./train.sh
+bash train.sh
 ```
 
 ## Trained Model
@@ -148,5 +148,5 @@ The result will be a file called `<output_path>.npy` in the provided *--output_p
 We provided a bash script **inference.sh** in **scripts** directory for Inference With example_data (**We provided our trained model in *trained_model* directory. Users should provide the model path from the training step to use their trained model**). Users can run this script in one line to complete this full process:
 ```
 cd scripts
-./inference.sh
+bash inference.sh
 ```

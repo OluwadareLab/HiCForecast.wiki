@@ -17,7 +17,7 @@ cd HiCForecast
 
 All the scripts are available in `scripts` directory and there is an *example_data* directory to run all the examples with our provided data. User should follow HiCForecast's following three steps to run with their own data:
 1. *Data Preprocessing*
-2. *Train*
+2. *Training*
 3. *Inference*
 
 # Step 3: Data Preprocessing

@@ -4,7 +4,7 @@
 ## [OluwadareLab, University of Colorado, Colorado Springs](https://uccs-bioinformatics.com/)
 ***
 
-![hicforecast_architecture](https://github.com/OluwadareLab/HiCForecast/hicforecast.jpg)
+![hicforecast_architecture][(https://github.com/OluwadareLab/HiCForecast/hicforecast.jpg)](https://github.com/OluwadareLab/HiCForecast/blob/main/hicforecast.jpg)
 
 Follow the links below to get started with HiCForecast
 * Installation

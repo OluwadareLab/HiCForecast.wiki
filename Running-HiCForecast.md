@@ -48,11 +48,11 @@ cd scripts
 ./makedata.sh
 ```
 
-### Our RAW Data
+## Our RAW Data
 We provided our raw data used in our experiment in the follow links:
 [https://zenodo.org/records/14531696/files/hicforecast_raw.zip?download=1](https://zenodo.org/records/14531696/files/hicforecast_raw.zip?download=1)
 
-### Our Processed Data
+## Our Processed Data
 We provided our processed data for chromosomes 19 from Mouse Embryogenesis (Dataset 1) in the follow links:
 [https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1](https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1)
 

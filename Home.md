@@ -11,6 +11,8 @@ Follow the links below to get started with HiCForecast
 > * [Pip](https://github.com/OluwadareLab/HiCForecast/wiki/Installation#pip)
 > * [Docker](https://github.com/OluwadareLab/HiCForecast/wiki/Installation#docker)
 * Running HiCForecast
-> * [Step 1: Data Preprocessing](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-1-data-preprocessing)
-> * [Step 2: Training](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-2-train)
-> * [Step 3: Inference](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-3-inference)
+> * [Step 1: Download Data](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#download-data)
+> * [Step 2: Get HiCForecast](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-0-get-hicforecast)
+> * [Step 3: Data Preprocessing](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-1-data-preprocessing)
+> * [Step 4: Training](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-2-train)
+> * [Step 5: Inference](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-3-inference)

@@ -22,8 +22,6 @@ PIP Packages:
    ```
    pip install -r requirements.txt
    ``` 
-***
-
 # Docker
 HiCForecast runs in a Docker-containerized environment. User do not need to install anything inside container. Our image is prebuild with all the necessary packages. To run HiCForecast in a docker container, follow these steps:
 1. Pull the HiCForecast docker image from docker hub using the command:

@@ -13,7 +13,7 @@ We provided our processed data for chromosomes 19 from Mouse Embryogenesis (Data
 [https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1](https://zenodo.org/records/14531696/files/processed_data.npy.zip?download=1)
 
 # Step 0: Get HiCForecast
-Before starting with Step 1, make sure you followed [Installation](https://github.com/OluwadareLab/HiCForecast/wiki/Installation) steps and all the packages are installed correctly. Our all examples are designed with the provided *example_data* in the repository. You can use your own data in *.cool* format or you can download our data from [zenodo](https://zenodo.org/records/14531696). We recommend to follow our example to better understand the file, folder, processing and output.
+Before starting with Step 1, make sure you followed [Installation](https://github.com/OluwadareLab/HiCForecast/wiki/Installation) steps and all the packages are installed correctly. Our all examples are designed with the provided *example_data* in the repository. You can use your own data in [.cool](https://cooler.readthedocs.io/en/latest/schema.html) format or you can download our data from [zenodo](https://zenodo.org/records/14531696). **We recommend to follow our example in every steps to better understand the file, folder, processing and output**.
 
 
 # Step 1: Data Preprocessing

@@ -121,7 +121,7 @@ The result will be a file called `<output_path>.npy` in the provided *--output_p
 
 ## Example: Inference with provided *example_data*
 1. Follow the steps in the *Example: Training with provided example_data* section to train model.
-2. Run `inference.py` script for inference. Provide the model path from the training step:
+2. Run `inference.py` script for inference. **Provide the model path from the training step**:
    ```
    cd scripts
    python3 inference.py --max_HiC 300 --patch_size 64 --cut_off --model_path ./HiCForecast_train_<current_time*>/cache/hicforecast.pkl --data_path ./../example_data/processed/input_patches/data_chr19_64.npy --output_path ./../HiCForecast_prediction --file_index_path ./../example_data/processed/input_patches/data_index_chr19_64.npy --no_batch_max --gt_path ./../example_data/processed/data_gt_chr19_64.npy
